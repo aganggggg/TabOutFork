@@ -1,0 +1,10 @@
+# Extension private key — NEVER commit
+extension.pem
+
+# Packed extension binary
+extension.crx
+
+# Claude Code / agent skills (local config)
+.claude/
+.agents/
+skills-lock.json
